@@ -2,10 +2,10 @@
   "source": "Google Scholar",
   "profileUrl": "https://scholar.google.com/citations?user=WaHuZvMAAAAJ&hl=en",
   "authorId": "WaHuZvMAAAAJ",
-  "lastUpdated": "2026-11-28T17:32:22.273Z",
-  "totalCitations": 4913,
+  "lastUpdated": "2026-11-29T17:51:21.733Z",
+  "totalCitations": 4914,
   "hIndex": 28,
-  "i10Index": 33,
+  "i10Index": 34,
   "citationHistory": [
     {
       "year": 2019,
@@ -37,7 +37,7 @@
     },
     {
       "year": 2026,
-      "citations": 737
+      "citations": 738
     }
   ],
   "knownScholarArticles": [
@@ -312,6 +312,14 @@
       "sourcePublication": "A transferable gut microbiota–bile acid pathway programs nanomedicine pharmacokinetics and therapeutic response"
     },
     {
+      "title": "Recent advances in the glioma tumor microenvironment (TME): cellular interactions, signaling networks, and therapeutic opportunities",
+      "authors": "AQ Moqbel, MU Ghani, H Chang, C Ban, H Cui",
+      "venue": "AQ Moqbel, MU Ghani, H Chang, C Ban, H Cui… - Neurobiology of …, 2026 - Elsevier",
+      "year": 2026,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0969996126004420",
+      "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
+    },
+    {
       "title": "Reprogramming the Myeloid–T Cell Ecosystem through Engineered Oncolytic Viruses for Durable Antitumor Immunity",
       "authors": "C Wu, W Gu, A Qin, H Liu, W Zheng, X Pan",
       "venue": "C Wu, W Gu, A Qin, H Liu, W Zheng, X Pan… - Critical Reviews in …, 2026 - Elsevier",
@@ -365,14 +373,6 @@
       "venue": "V Kumar, JH Stewart Iv - Cancers, 2026 - mdpi.com",
       "year": 2026,
       "url": "https://www.mdpi.com/2072-6694/18/16/2672",
-      "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
-    },
-    {
-      "title": "The immunosuppressive tumor microenvironment in glioblastoma",
-      "authors": "J Yang, J Li, M Jin, Y Lu, L Zhang",
-      "venue": "J Yang, J Li, M Jin, Y Lu, L Zhang - Frontiers in Immunology, 2026 - frontiersin.org",
-      "year": 2026,
-      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1806996/full",
       "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
     }
   ]
