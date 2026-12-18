@@ -2,7 +2,7 @@
   "source": "Google Scholar",
   "profileUrl": "https://scholar.google.com/citations?user=WaHuZvMAAAAJ&hl=en",
   "authorId": "WaHuZvMAAAAJ",
-  "lastUpdated": "2026-12-17T15:48:39.164Z",
+  "lastUpdated": "2026-12-18T15:45:59.482Z",
   "totalCitations": 4935,
   "hIndex": 28,
   "i10Index": 34,
@@ -296,6 +296,14 @@
   ],
   "recentCitations": [
     {
+      "title": "Engineered macrophage exosome-modified lipid nanoparticles enable co-delivery of YTHDF2 siRNA and IFN-γ mRNA for glioblastoma immunotherapy",
+      "authors": "C Wang, Z Sun, J Liu, Q Zhao, C Qiu, N Chi, Y Sun",
+      "venue": "C Wang, Z Sun, J Liu, Q Zhao, C Qiu, N Chi, Y Sun… - Biomaterials, 2027 - Elsevier",
+      "year": 2027,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0142961226008641",
+      "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
+    },
+    {
       "title": "The microbiota-drug delivery nexus: from pharmacomicrobiomics to live biotherapeutic delivery",
       "authors": "P Joyce",
       "venue": "P Joyce - Journal of Controlled Release, 2026 - Elsevier",
@@ -365,14 +373,6 @@
       "venue": "J Li, M Ding, J Sun, L Gao, Z Zhou, Q Zeng… - Frontiers in …, 2026 - frontiersin.org",
       "year": 2026,
       "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1924227/full",
-      "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
-    },
-    {
-      "title": "25 Years of Cancer Immunoediting: Dendritic Cells and Macrophages Filled the Missing Gap",
-      "authors": "V Kumar, JH Stewart Iv",
-      "venue": "V Kumar, JH Stewart Iv - Cancers, 2026 - mdpi.com",
-      "year": 2026,
-      "url": "https://www.mdpi.com/2072-6694/18/16/2672",
       "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
     }
   ]
