@@ -2,7 +2,7 @@
   "source": "Google Scholar",
   "profileUrl": "https://scholar.google.com/citations?user=WaHuZvMAAAAJ&hl=en",
   "authorId": "WaHuZvMAAAAJ",
-  "lastUpdated": "2026-12-29T17:16:05.135Z",
+  "lastUpdated": "2026-12-30T19:38:39.802Z",
   "totalCitations": 4960,
   "hIndex": 28,
   "i10Index": 34,
@@ -37,7 +37,7 @@
     },
     {
       "year": 2026,
-      "citations": 838
+      "citations": 836
     }
   ],
   "knownScholarArticles": [
@@ -337,10 +337,10 @@
     },
     {
       "title": "CD47-mediated efferocytosis in diseases: A comprehensive review",
-      "authors": "C Wang, S Yu, J Kang, S Yang, Z Pan, Y Zhao",
-      "venue": "C Wang, S Yu, J Kang, S Yang, Z Pan, Y Zhao… - Molecular Biology …, 2026 - Springer",
+      "authors": "C Wang, S Yu, J Kang, S Yang, Z Pan",
+      "venue": "C Wang, S Yu, J Kang, S Yang, Z Pan… - Molecular biology …, 2026 - pubmed.ncbi.nlm.nih.gov",
       "year": 2026,
-      "url": "https://link.springer.com/article/10.1007/s11033-026-12854-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42804006/",
       "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
     },
     {
@@ -360,19 +360,19 @@
       "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
     },
     {
-      "title": "Immunomodulatory potential of galing (Cayratia trifolia L. Domin) plant on IgM antibody and monocytes in Salmonella typhi-infected rats",
-      "authors": "N Rusli, A Jabbar, A Pascayantri",
-      "venue": "N Rusli, A Jabbar, A Pascayantri… - Current Research on …, 2026 - crbb-journal.com",
-      "year": 2026,
-      "url": "https://crbb-journal.com/ojs/index.php/crbb/article/view/150",
-      "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
-    },
-    {
       "title": "Targeting inhibitory phagocytosis checkpoints in cancer immunotherapy: mechanisms, therapeutic strategies, and translational challenges",
       "authors": "J Li, M Ding, J Sun, L Gao, Z Zhou, Q Zeng",
       "venue": "J Li, M Ding, J Sun, L Gao, Z Zhou, Q Zeng… - Frontiers in …, 2026 - frontiersin.org",
       "year": 2026,
       "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1924227/full",
+      "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
+    },
+    {
+      "title": "25 Years of Cancer Immunoediting: Dendritic Cells and Macrophages Filled the Missing Gap",
+      "authors": "V Kumar, JH Stewart Iv",
+      "venue": "V Kumar, JH Stewart Iv - Cancers, 2026 - mdpi.com",
+      "year": 2026,
+      "url": "https://www.mdpi.com/2072-6694/18/16/2672",
       "sourcePublication": "Dual phagocytosis-checkpoint blockade revitalizes immune surveillance in mouse models of glioblastoma"
     }
   ]
