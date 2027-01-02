@@ -2,8 +2,8 @@
   "source": "Google Scholar",
   "profileUrl": "https://scholar.google.com/citations?user=WaHuZvMAAAAJ&hl=en",
   "authorId": "WaHuZvMAAAAJ",
-  "lastUpdated": "2027-01-01T17:24:51.019Z",
-  "totalCitations": 4961,
+  "lastUpdated": "2027-01-02T16:16:07.261Z",
+  "totalCitations": 4963,
   "hIndex": 28,
   "i10Index": 34,
   "citationHistory": [
@@ -33,11 +33,15 @@
     },
     {
       "year": 2025,
-      "citations": 941
+      "citations": 942
     },
     {
       "year": 2026,
-      "citations": 835
+      "citations": 834
+    },
+    {
+      "year": 2027,
+      "citations": 22
     }
   ],
   "knownScholarArticles": [
